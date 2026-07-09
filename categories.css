@@ -1,0 +1,17 @@
+*{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.tablerow{
+    border-bottom: 1px solid grey ;
+    gap: 15px;
+}
+.toptable{
+    border-collapse: collapse;
+    width: 60%;
+
+}
+.toptable tr{
+    border-bottom: 1px solid #ddd;
+}
